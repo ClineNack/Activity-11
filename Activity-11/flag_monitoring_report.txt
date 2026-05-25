@@ -1,0 +1,21 @@
+=== SOC FLAG REPORT ===
+
+Name: Nopia, Cenon Ceimon N.
+Cyber Handle: ClineNack
+Score: 6/10
+Rating: Junior Analyst
+
+=== USER ANSWERS ===
+Q1: Flag{auth.log}
+Q2: Flag{10}
+Q3: Flag{4}
+Q4: Flag{203.0.113.50}
+Q5: Flag{203.0.113.50}
+Q6: Flag{Yes}
+Q7: Flag{#FLAG{entry_point_identified}}
+Q8: Flag{#FLAG{entry_point_identified}}
+Q9: Flag{45.33.32.1}
+Q10: Flag{45.33.32.1 - 16 - 203.0.113.50}
+
+=== RESULT ===
+Status: NEEDS IMPROVEMENT
